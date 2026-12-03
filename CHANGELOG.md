@@ -4,9 +4,13 @@
 
 The entries below were populated from the repository commit history and grouped by commit date.
 
+## Week 2026-W49
+
+- [8a0bf1a] added github and gitlab Signed-off-by: Joseph Harry <findarato@gmail.com> — Joseph Harry
+
 ## Week 2026-W45
 
-- [22bbba2] fix: Distrobox: Ansible boxes now have the correct mounts Signed-off-by: Joseph Harry <findarato@gmail.com> — Joseph Harry
+- [a10c98c] fix: Distrobox: Ansible boxes now have the correct mounts Signed-off-by: Joseph Harry <findarato@gmail.com> — Joseph Harry
 - [055bdf0] feat: Added some opencode plugins Signed-off-by: Joseph Harry <findarato@gmail.com> — Joseph Harry
 - [06b0c6f] feat: Added a few plugins Signed-off-by: Joseph Harry <findarato@gmail.com> — Joseph Harry
 - [7973d72] catching up scripts Signed-off-by: Joseph Harry <findarato@gmail.com> — Joseph Harry
